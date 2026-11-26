@@ -14,7 +14,7 @@ if [ -z "${bashscripts:-}" ]; then
     unset _ba_src
 fi
 export bashscripts
-case ":$PATH:" in *":$bashscripts:"*) ;; *) PATH="$PATH:$bashscripts:$bashscripts/terminal_youtube_player" ;; esac
+case ":$PATH:" in *":$bashscripts:"*) ;; *) PATH="$PATH:$bashscripts:$HOME/public/yt" ;; esac
 
 export EDITOR="${EDITOR:-code}"
 

@@ -30,9 +30,9 @@ The main collection of scripts and shell aliases. Source `bashrc_aliases` from y
 
 | Folder | Description |
 |--------|-------------|
-| [bash_scripts/terminal_youtube_player/](bash_scripts/terminal_youtube_player/) | Download and play YouTube videos from the terminal using mplayer |
+| [yt](https://github.com/k1monfared/yt) (separate private repo, `~/public/yt`) | Play, stream, or download YouTube videos from the terminal |
 | [bash_scripts/rip_audio_cd/](bash_scripts/rip_audio_cd/) | Rip audio CDs to MP3 using cdparanoia and lame |
-| [bash_scripts/libby/](bash_scripts/libby/) | Browser userscript to download Libby/OverDrive audiobooks as MP3s |
+| [loan_saver](https://github.com/k1monfared/loan_saver) (separate repo, `~/public/loan_saver`) | Userscript and Android app to download Libby audiobooks as MP3s. `libby_get` in this repo files the downloads |
 | [bash_scripts/deprecated/overdrive/](bash_scripts/deprecated/overdrive/) | (Deprecated) ODM-based OverDrive audiobook downloader |
 
 ### [latex/](latex/)

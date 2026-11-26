@@ -78,9 +78,7 @@ ENTRIES=(
     "Photos|copy_canon|Copy from Canon|sh \$bashscripts/copy_canon.sh"
 
     "Media|mic|Record audio|sh \$bashscripts/record.sh"
-    "Media|yt|YouTube (repeat)|yt"
-    "Media|ytn|YouTube (N times)|ytn"
-    "Media|ytp|YouTube (once)|ytp"
+    "Media|yt|YouTube: play, -s stream, -d download, -r N repeat|yt"
     "Media|libby_get|Organize audiobooks|libby_get"
 
     "Projects|new_project|Create project|new_project"
