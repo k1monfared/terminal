@@ -208,7 +208,7 @@ The browser userscript that captures audiobook MP3s (and the Android app) now li
 
 | Folder | Description |
 |--------|-------------|
-| [terminal_youtube_player/](terminal_youtube_player/) | Download and play YouTube videos from the terminal |
+| `yt` (separate repo, `~/public/yt`) | Play, stream, or download YouTube videos: `yt ID`, `yt -d ID`, `yt -s ID`, `yt -r N ID` |
 | [rip_audio_cd/](rip_audio_cd/) | Rip audio CDs to MP3 |
 | [new_machine_setup/](new_machine_setup/) | Checklist for setting up a new Linux machine |
 | [deprecated/overdrive/](deprecated/overdrive/) | (Deprecated) ODM-based OverDrive downloader |
